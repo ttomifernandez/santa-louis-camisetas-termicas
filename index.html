@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santa Louis - Camisetas Térmicas Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fondo animado -->
+    <div class="background-animation"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="logo-mark">SL</div>
+            <h1 class="hero-title">
+                <span class="word">Temperatura</span>
+                <span class="word">bajo</span>
+                <span class="word">control</span>
+            </h1>
+            <p class="hero-subtitle">Camisetas térmicas que se adaptan a tu cuerpo. Tecnología inteligente. Diseño minimalista.</p>
+            
+            <div class="hero-cta">
+                <button class="btn btn-primary" id="ctaButton">Descubre la colección</button>
+                <a href="#features" class="btn btn-secondary">Más información</a>
+            </div>
+
+            <div class="hero-image-container">
+                <div class="shirt-visual">
+                    <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="shirtGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#16213e;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Cuello -->
+                        <ellipse cx="100" cy="40" rx="25" ry="20" fill="url(#shirtGradient)"/>
+                        <!-- Cuerpo -->
+                        <path d="M 75 55 L 60 150 Q 60 180 80 200 L 120 200 Q 140 180 140 150 L 125 55 Z" fill="url(#shirtGradient)" stroke="#00d4ff" stroke-width="1.5"/>
+                        <!-- Mangas izquierda -->
+                        <ellipse cx="50" cy="90" rx="20" ry="45" fill="url(#shirtGradient)" stroke="#00d4ff" stroke-width="1"/>
+                        <!-- Mangas derecha -->
+                        <ellipse cx="150" cy="90" rx="20" ry="45" fill="url(#shirtGradient)" stroke="#00d4ff" stroke-width="1"/>
+                        <!-- Detalles térmicos -->
+                        <circle cx="100" cy="80" r="8" fill="#ff006e" opacity="0.7"/>
+                        <circle cx="85" cy="120" r="6" fill="#ff006e" opacity="0.6"/>
+                        <circle cx="115" cy="110" r="6" fill="#ff006e" opacity="0.6"/>
+                    </svg>
+                </div>
+                <div class="thermal-indicator">
+                    <div class="thermal-bar"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-header">
+            <h2>¿Por qué Santa Louis?</h2>
+            <p class="section-subtitle">Tres razones para elegir nuestra tecnología</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon thermal-icon">
+                    <span>🌡️</span>
+                </div>
+                <h3>Regulación Térmica</h3>
+                <p>Mantiene tu temperatura ideal en cualquier clima. Frío extremo o calor, tu cuerpo está cómodo.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon comfort-icon">
+                    <span>✨</span>
+                </div>
+                <h3>Comodidad Premium</h3>
+                <p>Tela de alta densidad con elasticidad natural. Te mueves como nunca, sin restricciones.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon design-icon">
+                    <span>🎨</span>
+                </div>
+                <h3>Diseño Minimalista</h3>
+                <p>Limpio, moderno, atemporal. Una camiseta que funciona en cualquier contexto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Section -->
+    <section class="tech-specs">
+        <div class="tech-grid">
+            <div class="tech-item">
+                <h4>Composición</h4>
+                <p class="tech-value">73% Algodón + 27% Poliéster inteligente</p>
+            </div>
+            <div class="tech-item">
+                <h4>Rango Térmico</h4>
+                <p class="tech-value">-5°C a +35°C</p>
+            </div>
+            <div class="tech-item">
+                <h4>Lavado</h4>
+                <p class="tech-value">Máquina 30°C • Mantiene propiedades</p>
+            </div>
+            <div class="tech-item">
+                <h4>Durabilidad</h4>
+                <p class="tech-value">500+ ciclos de lavado</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="social-proof">
+        <h2>Lo que dicen nuestros clientes</h2>
+        <div class="testimonials">
+            <div class="testimonial-card">
+                <p class="rating">★★★★★</p>
+                <p class="testimonial-text">"No puedo vivir sin estas camisetas. La diferencia es real. Mi cuerpo está siempre a la temperatura perfecta."</p>
+                <p class="testimonial-author">— María, Buenos Aires</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="rating">★★★★★</p>
+                <p class="testimonial-text">"Calidad increíble. La uso todos los días. Es como si la camiseta supiera lo que mi cuerpo necesita."</p>
+                <p class="testimonial-author">— Carlos, Madrid</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="rating">★★★★★</p>
+                <p class="testimonial-text">"Mejor inversión que hice en ropa. Merece cada peso. Recomendación 100%."</p>
+                <p class="testimonial-author">— Sofia, Bogotá</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing">
+        <h2>Elige tu plan</h2>
+        <div class="pricing-cards">
+            <div class="pricing-card basic">
+                <h3>Starter</h3>
+                <p class="price"><span class="currency">$</span>49</p>
+                <p class="price-subtitle">Una camiseta premium</p>
+                <ul class="features-list">
+                    <li>✓ Regulación térmica avanzada</li>
+                    <li>✓ Diseño exclusivo</li>
+                    <li>✓ Garantía 2 años</li>
+                </ul>
+                <button class="btn btn-outline">Seleccionar</button>
+            </div>
+
+            <div class="pricing-card popular">
+                <div class="badge">Más popular</div>
+                <h3>Colección Completa</h3>
+                <p class="price"><span class="currency">$</span>129</p>
+                <p class="price-subtitle">3 camisetas + 1 gratis</p>
+                <ul class="features-list">
+                    <li>✓ 4 colores diferentes</li>
+                    <li>✓ Envío gratis</li>
+                    <li>✓ Garantía 3 años</li>
+                    <li>✓ Acceso a comunidad VIP</li>
+                </ul>
+                <button class="btn btn-primary">Comprar ahora</button>
+            </div>
+
+            <div class="pricing-card elite">
+                <h3>Edición Elite</h3>
+                <p class="price"><span class="currency">$</span>199</p>
+                <p class="price-subtitle">Colección limitada</p>
+                <ul class="features-list">
+                    <li>✓ 6 camisetas edición limitada</li>
+                    <li>✓ Envío express</li>
+                    <li>✓ Garantía lifetime</li>
+                    <li>✓ Soporte prioritario</li>
+                </ul>
+                <button class="btn btn-outline">Comprar ahora</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <h2>Preguntas frecuentes</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    <span>¿Cómo funciona la regulación térmica?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Nuestra tecnología de fibra inteligente detecta cambios de temperatura y se expande o contrae automáticamente, manteniendo tu cuerpo en la zona de confort óptima. Es como tener aire acondicionado personal.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    <span>¿Se puede lavar normalmente?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Sí. Lava en máquina a 30°C con agua fría. No uses secadora de calor alto. La tecnología térmica se mantiene intacta después de cientos de lavados.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    <span>¿Hay garantía de devolución?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>30 días dinero de vuelta, sin preguntas. Si no te enamoras de la camiseta, devolvemos tu dinero completo. Nuestra confianza es total.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    <span>¿Cuál es el mejor rango de talla?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Disponemos en XS a 3XL. La recomendación es tu talla normal, sin ir a oversized. Todas tienen el mismo nivel de regulación térmica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="final-cta">
+        <h2>¿Listo para la revolución térmica?</h2>
+        <p>Únete a miles de clientes satisfechos. Tu cuerpo te lo va a agradecer.</p>
+        <button class="btn btn-primary btn-large" id="finalCTA">Comprar ahora</button>
+        <p class="guarantee">✓ 30 días dinero de vuelta • ✓ Envío gratis • ✓ Garantía de por vida</p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Santa Louis</h4>
+                <p>Camisetas térmicas inteligentes para el mundo moderno.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Links</h4>
+                <ul>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#">Términos</a></li>
+                    <li><a href="#">Privacidad</a></li>
+                    <li><a href="#">Envíos</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">TikTok</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Santa Louis. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
