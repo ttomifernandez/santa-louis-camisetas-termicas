@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /private
+
+Sitemap: https://santa-louis-camisetas-termicas.vercel.app/sitemap.xml
